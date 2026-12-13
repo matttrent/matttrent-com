@@ -1,7 +1,5 @@
 import type { ImageMetadata } from "astro";
-import type { CollectionEntry } from "astro:content";
 import type { GalleryImage } from "@mttypes/gallery";
-import { isPublished } from "@utils/content";
 
 /**
  * Get images for a specific gallery, respecting photos array if present
@@ -27,8 +25,7 @@ export async function getGalleryImages(
 
   // Filter images that belong to this gallery
   const galleryImageEntries = Object.entries(allImages)
-    .filter(([path]) => path.includes(`/gallery/${imageDirPath}/`))
-    .filter(([path]) => !path.endsWith('gallery.yaml'));
+    .filter(([path]) => path.includes(`/gallery/${imageDirPath}/`));
 
   // If photos array specified, use that for ordering
   if (photos && photos.length > 0) {
@@ -62,16 +59,4 @@ export async function getGalleryImages(
       height: module.default.height,
     }))
     .sort((a, b) => a.alt.localeCompare(b.alt));
-}
-
-/**
- * Filter galleries based on draft status and environment
- *
- * @param galleries - Array of gallery collection entries
- * @returns Filtered array (excludes drafts in production)
- */
-export function filterPublishedGalleries<T extends CollectionEntry<"galleries">>(
-  galleries: T[]
-): T[] {
-  return galleries.filter(isPublished);
 }
