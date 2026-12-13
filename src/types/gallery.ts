@@ -11,8 +11,6 @@ export const gallerySchema = z.object({
   photos: z.array(z.string()).optional(),
 });
 
-export type Gallery = z.infer<typeof gallerySchema>;
-
 /**
  * Image representation for gallery rendering
  */

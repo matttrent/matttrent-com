@@ -1,5 +1,5 @@
 {
-  "name": "",
+  "name": "matttrent.com",
   "type": "module",
   "version": "0.0.1",
   "engines": {
@@ -7,7 +7,6 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "start": "astro dev",
     "build": "astro check && astro build",
     "preview": "astro preview",
     "astro": "astro"
@@ -20,8 +19,7 @@
     "astro": "^7.3.8",
     "justified-layout": "^4.1.0",
     "photoswipe": "^5.4.4",
-    "typescript": "^5.6.3",
-    "yaml": "^2.8.1"
+    "typescript": "^5.6.3"
   },
   "devDependencies": {
     "@types/justified-layout": "^4.1.4"

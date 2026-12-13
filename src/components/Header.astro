@@ -1,6 +1,4 @@
 ---
-// import "@css/shared.css";
-
 interface Props {
   title: string;
   subtitle?: string;
@@ -29,7 +27,7 @@ const { title, subtitle } = Astro.props;
     padding: 1.5rem;
 
     font-size: 1.4rem;
-    font-family: "Gill Sans", "Gill Sans MT", Calibri, sans-serif;
+    font-family: var(--sans-fonts);
 
     a {
       text-decoration: none;
@@ -64,8 +62,6 @@ const { title, subtitle } = Astro.props;
     margin-bottom: 1.5rem;
     font-size: 3.2rem;
     line-height: 1;
-    font-family: et-book, Palatino, "Palatino Linotype", "Palatino LT STD",
-      "Book Antiqua", Georgia, serif;
   }
 
   h2 {
@@ -76,8 +72,6 @@ const { title, subtitle } = Astro.props;
     font-size: 1.8rem;
     display: block;
     line-height: 1;
-    font-family: et-book, Palatino, "Palatino Linotype", "Palatino LT STD",
-      "Book Antiqua", Georgia, serif;
   }
   
 </style>

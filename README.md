@@ -1,6 +1,6 @@
 # matttrent.com
 
-Personal website website built with Astro deployed to GitHub Pages.
+Personal website built with Astro deployed to GitHub Pages.
 
 
 ## To do
@@ -14,7 +14,7 @@ New design
 - [x] blockquotes styling
 - [x] iframes styling
 - [x] Mobile styling
-- [x] Single style defition for `<dl>` shared across list components
+- [x] Single style definition for `<dl>` shared across list components
 - [x] Single style definition for `<figure>` shared across components
 - [ ] Tables styling
 - [ ] Full width content (table, code, div, etc.)
@@ -35,7 +35,7 @@ Other
 Gallery
 
 - [x] Create GalleryLayout component and have better gallery styling on gallery pages
-- [x] Refartor code in [..id].astro to have a cleaner component.  Figure out what nedes to be in helper method
+- [x] Refactor code in [..id].astro to have a cleaner component.  Figure out what needs to be in helper method
 - [x] Create GalleryList component to share with root page
 - [x] Think about how I want to merge with ImageGrid
 - [ ] Consider switching galleries from YAML to MDX format (like notes) to support richer introductory content with markdown/MDX before photo grid

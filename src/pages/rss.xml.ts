@@ -1,14 +1,10 @@
 import rss from '@astrojs/rss';
 import { getCollection, render } from 'astro:content';
-import type { CollectionEntry } from 'astro:content';
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import { getContainerRenderer as getMDXRenderer } from "@astrojs/mdx/container-renderer";
 import { loadRenderers } from "astro:container";
 import type { APIContext } from 'astro';
-
-
-type Note = CollectionEntry<"notes">;
-
+import { isPublished } from '@utils/content';
 
 export async function GET(context: APIContext) {
 
@@ -16,9 +12,7 @@ export async function GET(context: APIContext) {
   const container = await AstroContainer.create({ renderers });
 
   const noteEntries = (
-    await getCollection("notes", ({ data }: Note) => {
-      return import.meta.env.PROD ? data.isDraft !== true : true;
-    })
+    await getCollection("notes", isPublished)
   ).sort((a, b) => b.data.createdAt.valueOf() - a.data.createdAt.valueOf());
 
   const items = [];

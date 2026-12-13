@@ -29,5 +29,5 @@
   }
 
   dl dt {
-    font-family: "Gill Sans", "Gill Sans MT", Calibri, sans-serif;
+    font-family: var(--sans-fonts);
   }

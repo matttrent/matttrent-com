@@ -1,5 +1,4 @@
 ---
-// import "@css/shared.css";
 ---
 
 <article class="gridContainer">
@@ -7,9 +6,6 @@
 </article>
 
 <style is:global>
-  article {
-  }
-
   article > *,
   article > section > * {
     grid-column: text-start / text-end;
@@ -51,7 +47,6 @@
     font-style: italic;
     font-weight: 400;
     margin-top: var(--prose-h2-margin);
-    /* margin-bottom: 1.4rem; */
     font-size: 2.2rem;
     line-height: 1;
   }
@@ -66,7 +61,6 @@
     font-weight: 400;
     font-size: 1.7rem;
     margin-top: 0.6rem;
-    /* margin-bottom: 1.4rem; */
     line-height: 1;
   }
 
@@ -83,7 +77,6 @@
   article p {
     font-size: 1.4rem;
     line-height: 2rem;
-    /* margin-bottom: 1.4rem; */
     padding-right: 0;
     vertical-align: baseline;
   }
@@ -95,7 +88,6 @@
     line-height: 2rem;
   }
 
-  /* Commenting out spacing for definition list for now */
   article dt:not(:first-of-type),
   article dd:not(:first-of-type),
   article li:not(:first-child) {

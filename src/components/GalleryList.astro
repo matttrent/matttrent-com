@@ -3,13 +3,11 @@ import { getCollection, type CollectionEntry } from "astro:content";
 import { groupAndSortByDate } from "@utils/dateGrouping";
 import { isPublished } from "@utils/content";
 
-// Get all galleries and filter by draft status
-
 import "@css/deflist.css";
 
 type Gallery = CollectionEntry<"galleries">;
 
-// Get all non-draft notes
+// Get all non-draft galleries
 const allGalleries = await getCollection("galleries", isPublished);
 
 const sortedYearGroups = groupAndSortByDate(allGalleries, {

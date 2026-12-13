@@ -1,7 +1,6 @@
 ---
 import { groupAndSortByDate } from "@utils/dateGrouping";
 
-// import "@css/shared.css";
 import "@css/deflist.css";
 
 export interface CVItem {
@@ -17,8 +16,7 @@ interface Props {
 
 const { items } = Astro.props;
 const sortedDateGroups = groupAndSortByDate(items, {
-  groupKey: (item) => item.dates.split("-")[0],
-  displayKey: (item) => item.dates,
+  groupKey: (item) => item.dates,
 });
 ---
 
