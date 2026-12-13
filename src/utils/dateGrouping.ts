@@ -4,9 +4,7 @@ export function groupAndSortByDate<T>(
   items: T[],
   options: {
     groupKey: (item: T) => string | number;
-    displayKey?: (item: T) => string | number;
     sortKey?: (item: T) => any;
-    sortDescending?: boolean;
   }
 ): [string | number, T[]][] {
   // If sortKey is provided, sort the items first
@@ -14,9 +12,9 @@ export function groupAndSortByDate<T>(
     ? [...items].sort((a, b) => {
         const valueA = options.sortKey!(a);
         const valueB = options.sortKey!(b);
-        return options.sortDescending !== false ? 
-          (valueB > valueA ? 1 : -1) : 
-          (valueA > valueB ? 1 : -1);
+        if (valueB > valueA) return 1;
+        if (valueA > valueB) return -1;
+        return 0;
       })
     : items;
 
@@ -27,13 +25,12 @@ export function groupAndSortByDate<T>(
   // Group items while preserving order
   for (const item of sortedItems) {
     const key = options.groupKey(item);
-    const displayKey = options.displayKey?.(item) ?? key;
-    
-    if (!grouped[displayKey]) {
-      grouped[displayKey] = [];
-      groupOrder.push(displayKey.toString());
+
+    if (!grouped[key]) {
+      grouped[key] = [];
+      groupOrder.push(key.toString());
     }
-    grouped[displayKey].push(item);
+    grouped[key].push(item);
   }
 
   // Return entries in original group order
