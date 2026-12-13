@@ -25,7 +25,7 @@ const professionalExperience = [
     id: "adobe",
     subject: `<em>Computer Scientist</em>, <a href="http://adobe.com">Adobe</a>, San Francisco, CA.`,
     description:
-      "Designed and implemented mobile photography apps, covering GPU-processing frameworks, implementing image processing algorithms, and desiging interfaces to expose those algorithms. Developing data pipelines for creative products. Conducting research identifying and classifying visual style of images, as well as recommending content-specific edits.",
+      "Designed and implemented mobile photography apps, covering GPU-processing frameworks, implementing image processing algorithms, and designing interfaces to expose those algorithms. Developing data pipelines for creative products. Conducting research identifying and classifying visual style of images, as well as recommending content-specific edits.",
   },
   {
     dates: "2011-2012",
@@ -46,7 +46,7 @@ const professionalExperience = [
     id: "brightside",
     subject: `<em>Principal Software Developer / Researcher</em>, <a href="https://www.dolby.com/us/en/brands/dolby-vision.html">BrightSide Technologies</a>, Vancouver, BC.`,
     description:
-      "Responsible for the complete design, development, and implementation of a the video processing pipeline for LED-backlight display prototype, the BrightSide DR37-P. Developed the GPU-accelerated software used for all demos, securing 2 years worth of investment capital. Created third-party API for display hardware. Expanded IP portfolio.",
+      "Responsible for the complete design, development, and implementation of the video processing pipeline for LED-backlight display prototype, the BrightSide DR37-P. Developed the GPU-accelerated software used for all demos, securing 2 years worth of investment capital. Created third-party API for display hardware. Expanded IP portfolio.",
   },
 ];
 
